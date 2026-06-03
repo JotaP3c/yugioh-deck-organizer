@@ -1,0 +1,6 @@
+Nome: Majesty of the White Dragons
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Show up to 3 "Blue-Eyes White Dragon(s)" from your hand, face-up field, and/or GY, then destroy that many cards your opponent controls. You can banish this card from your GY; Ritual Summon 1 Ritual Monster from your hand, by Tributing "Blue-Eyes White Dragon(s)" from your hand or field whose total Levels exactly equal the Level of that Ritual Monster. You can only use each effect of "Majesty of the White Dragons" once per turn.

@@ -1,0 +1,6 @@
+Nome: Monster Reborn
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Escolha 1 monstro em qualquer Cemitério; Invoque-o por Invocação-Especial.

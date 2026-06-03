@@ -1,0 +1,7 @@
+Nome: Azure-Eyes Silver Dragon
+Quantidade no deck: 2
+Tipo: Monster / Dragon / Synchro / Effect
+
+Descricao:
+1 Regulador + 1 ou mais Monstros Normais não-Reguladores
+Se este card for Invocado por Invocação-Especial: os monstros do Tipo Dragão que você controla atualmente não podem ser escolhidos como alvo ou destruídos por efeitos de cards até o final do próximo turno. Uma vez por turno, durante sua Fase de Apoio: você pode escolher 1 Monstro Normal no seu Cemitério; Invoque o alvo por Invocação-Especial.

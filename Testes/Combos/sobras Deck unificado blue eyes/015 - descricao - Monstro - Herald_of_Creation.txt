@@ -1,0 +1,6 @@
+Nome: Herald of Creation
+Quantidade no deck: 1
+Tipo: Monster / Spellcaster / Effect
+
+Descricao:
+Uma vez por turno: você pode descartar 1 card e, depois, escolher 1 monstro de Nível 7 ou mais no seu Cemitério; adicione o alvo a sua mão.

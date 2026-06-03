@@ -1,0 +1,6 @@
+Nome: Dragon Shrine
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Envie 1 monstro Dragão do seu Deck para o Cemitério e, depois, se esse monstro no seu Cemitério for um Monstro Normal Dragão, você pode enviar mais 1 monstro Dragão do seu Deck para o Cemitério. Você só pode ativar 1 "Santuário do Dragão" por turno.

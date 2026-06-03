@@ -1,0 +1,8 @@
+Nome: Enemy Controller
+Quantidade no deck: 1
+Tipo: Spell / Quick-Play
+
+Descricao:
+Ative 1 desses efeitos.
+● Escolha 1 monstro com a face para cima que seu oponente controla; mude a posição de batalha do alvo.
+● Ofereça 1 monstro como Tributo e, depois, escolha 1 monstro com a face para cima que seu oponente controla; tome o controle do alvo até a Fase Final.

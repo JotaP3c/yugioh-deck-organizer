@@ -1,0 +1,6 @@
+Nome: Cards of Consonance
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Descarte 1 Regulador Dragão com 1000 ou menos de ATK; compre 2 cards.

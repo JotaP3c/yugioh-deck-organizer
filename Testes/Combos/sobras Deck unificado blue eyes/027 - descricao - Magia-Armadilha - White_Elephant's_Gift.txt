@@ -1,0 +1,6 @@
+Nome: White Elephant's Gift
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Envie para o Cemitério 1 Monstro que não seja de Efeito com a face para cima que você controla; compre 2 cards.

@@ -1,0 +1,6 @@
+Nome: Called by the Grave
+Quantidade no deck: 1
+Tipo: Spell / Quick-Play
+
+Descricao:
+Escolha 1 monstro no Cemitério do seu oponente; bana-o e, se isso acontecer, até o final do próximo turno, seus efeitos são negados, assim como os efeitos ativados e efeitos no campo de monstros com o mesmo nome original.

@@ -1,0 +1,6 @@
+Nome: Blue-Eyes Ultimate Dragon
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Fusion
+
+Descricao:
+"Dragão Branco de Olhos Azuis" + "Dragão Branco de Olhos Azuis" + "Dragão Branco de Olhos Azuis"

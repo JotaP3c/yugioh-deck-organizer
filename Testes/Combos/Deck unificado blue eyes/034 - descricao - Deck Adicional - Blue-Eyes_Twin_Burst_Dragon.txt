@@ -1,0 +1,7 @@
+Nome: Blue-Eyes Twin Burst Dragon
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Fusion / Effect
+
+Descricao:
+"Dragão Branco de Olhos Azuis" + "Dragão Branco de Olhos Azuis"
+Deve ser Invocado por Invocação-Fusão ou Invocação-Especial ao enviar os monstros acima que você controla para o Cemitério. Não pode ser destruído em batalha. Este card pode realizar até 2 ataques contra monstros durante cada Fase de Batalha. No final da Etapa de Dano, quando este card atacar um monstro do oponente, mas o monstro do oponente não for destruído na batalha: você pode banir esse monstro do oponente.

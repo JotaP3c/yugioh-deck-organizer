@@ -1,0 +1,6 @@
+Nome: Champion's Vigilance
+Quantidade no deck: 1
+Tipo: Trap / Counter
+
+Descricao:
+Se você controlar um Monstro Normal de Nível 7 ou mais, quando um monstro seria Invocado OU um Card de Magia/Armadilha for ativado: negue a Invocação ou ativação e, se isso acontecer, destrua esse card.

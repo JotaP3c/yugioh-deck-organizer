@@ -1,0 +1,6 @@
+Nome: Dictator of D.
+Quantidade no deck: 2
+Tipo: Monster / Spellcaster / Effect
+
+Descricao:
+Enquanto você controlar um monstro "Olhos Azuis", você seleciona os alvos dos ataques do seu oponente. Você só pode usar cada um dos seguintes efeitos de "Ditador dos Dragões" uma vez por turno. Você pode enviar 1 "Dragão Branco de Olhos Azuis" da sua mão ou do Deck para o Cemitério; Invoque este card por Invocação-Especial da sua mão. Você pode descartar 1 "Dragão Branco de Olhos Azuis" ou 1 card que o mencione e, depois, escolha 1 monstro "Olhos Azuis" no seu Cemitério; Invoque-o por Invocação-Especial.

@@ -1,0 +1,6 @@
+Nome: Hieratic Dragon of Tefnuit
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Effect
+
+Descricao:
+Se somente seu oponente controlar um monstro, você pode Invocar este card por Invocação-Especial (da sua mão). Não pode atacar durante o turno em que foi Invocado por Invocação-Especial desta forma. Quando este card for oferecido como Tributo: Invoque por Invocação-Especial 1 Monstro Normal Dragão da sua mão, do Deck ou do Cemitério e torne seu ATK/DEF 0.

@@ -1,0 +1,6 @@
+Nome: Mirage Dragon
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Effect
+
+Descricao:
+Seu oponente não pode ativar Cards de Armadilha durante a Fase de Batalha.

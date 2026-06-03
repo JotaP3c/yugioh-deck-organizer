@@ -1,0 +1,6 @@
+Nome: Rider of the Storm Winds
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Tuner / Effect
+
+Descricao:
+Você pode escolher 1 Monstro Normal do Tipo Dragão que você controla; equipe este monstro da sua mão ou do campo no alvo. Se um monstro equipado com este card atacar um monstro em Posição de Defesa, cause dano de batalha perfurante ao seu oponente. Se um monstro equipado com este card seria destruído, em vez disso, destrua este card.

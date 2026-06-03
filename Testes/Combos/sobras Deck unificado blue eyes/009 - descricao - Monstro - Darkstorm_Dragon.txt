@@ -1,0 +1,7 @@
+Nome: Darkstorm Dragon
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Gemini / Effect
+
+Descricao:
+Este card é considerado um Monstro Normal enquanto estiver com a face para cima no campo ou no Cemitério. Enquanto este card estiver com a face para cima no campo, você pode Invocá-lo por Invocação-Normal para torná-lo um Monstro de Efeito com este efeito.
+● Uma vez por turno: você pode enviar 1 Card de Magia/Armadilha com a face para cima que você controla para o Cemitério; destrua todos os Cards de Magia e de Armadilha no campo.

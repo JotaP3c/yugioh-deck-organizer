@@ -1,0 +1,6 @@
+Nome: Destined Rivals
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Se você controlar "Dragão Branco de Olhos Azuis" ou "Mago Negro": até o final deste turno, negue os efeitos de todos os monstros com a face para cima que seu oponente controla atualmente. Você só pode ativar 1 "Rivais Destinados" por turno.

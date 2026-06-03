@@ -1,0 +1,6 @@
+Nome: Blue-Eyes White Dragon
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Normal
+
+Descricao:
+''Este dragão lendário é uma poderosa máquina de destruição. Praticamente invencível, muito poucos enfrentaram esta magnífica criatura e viveram para contar a história.''
