@@ -1,0 +1,10 @@
+Nome: The Fallen & The Virtuous
+Quantidade no deck: 2
+Tipo: Spell / Quick-Play
+
+Descricao:
+(Este card deve ser sempre considerado como um card "Marcado" e "Dogmatika".)
+Ative 1 desses efeitos;
+● Envie 1 monstro que mencione "Caído de Arbaz" do seu Deck Adicional para o Cemitério e, depois, escolha 1 card com a face para cima no campo; destrua-o.
+● Se você tiver um monstro "Ecclesia" no seu campo ou Cemitério: escolha 1 monstro em qualquer Cemitério; Invoque-o por Invocação-Especial no seu campo.
+Você só pode ativar 1 "O Caído e a Virtuosa" por turno.

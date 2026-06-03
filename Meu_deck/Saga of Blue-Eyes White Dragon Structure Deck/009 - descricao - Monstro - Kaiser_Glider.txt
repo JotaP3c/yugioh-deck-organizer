@@ -1,0 +1,6 @@
+Nome: Kaiser Glider
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Effect
+
+Descricao:
+Não pode ser destruído em uma batalha com um monstro que tenha o mesmo ATK. Se este card for destruído e enviado para o Cemitério: escolha 1 monstro no campo; devolva o alvo para a mão.

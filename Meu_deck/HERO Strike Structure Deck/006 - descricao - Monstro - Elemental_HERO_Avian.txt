@@ -1,0 +1,6 @@
+Nome: Elemental HERO Avian
+Quantidade no deck: 1
+Tipo: Monster / Warrior / Normal
+
+Descricao:
+''Um HERÓI do Elemento alado que vaga pelo céu e manipula o vento. O seu ataque característico, o Quebra-penas, derruba vilões com golpe vindo dos céus.''

@@ -1,0 +1,6 @@
+Nome: Summoner Monk
+Quantidade no deck: 1
+Tipo: Monster / Spellcaster / Effect
+
+Descricao:
+Enquanto este card estiver com a face para cima no campo, ele não pode ser oferecido como Tributo. Se este card for Invocado por Invocação-Normal ou Virar: coloque este card em Posição de Defesa. Uma vez por turno: você pode descartar 1 Magia; Invoque por Invocação-Especial 1 monstro de Nível 4 do seu Deck, mas esse monstro não pode atacar neste turno.

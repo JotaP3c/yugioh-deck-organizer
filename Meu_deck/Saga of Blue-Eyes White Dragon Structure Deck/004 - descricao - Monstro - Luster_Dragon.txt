@@ -1,0 +1,6 @@
+Nome: Luster Dragon
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Normal
+
+Descricao:
+''Este dragão se alimenta de esmeraldas. Encantados por este monstro mesmo quando atacados, poucas pessoas vivem para contar de sua beleza.''

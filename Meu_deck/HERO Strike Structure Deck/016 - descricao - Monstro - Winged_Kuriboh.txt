@@ -1,0 +1,6 @@
+Nome: Winged Kuriboh
+Quantidade no deck: 1
+Tipo: Monster / Fairy / Effect
+
+Descricao:
+Se este card no campo for destruído e enviado para o Cemitério: pelo resto deste turno, você não sofre dano de batalha.

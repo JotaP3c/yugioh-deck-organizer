@@ -1,0 +1,6 @@
+Nome: Elemental HERO Heat
+Quantidade no deck: 1
+Tipo: Monster / Pyro / Effect
+
+Descricao:
+Este card ganha 200 de ATK para cada monstro "HERÓI do Elemento" que você controla.

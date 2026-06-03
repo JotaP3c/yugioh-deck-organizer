@@ -1,0 +1,6 @@
+Nome: Form Change
+Quantidade no deck: 1
+Tipo: Spell / Quick-Play
+
+Descricao:
+Escolha 1 Monstro de Fusão "HERÓI" que você controla; devolva-o para o Deck Adicional e, depois, Invoque por Invocação-Especial do seu Deck Adicional, 1 monstro "HERÓI Mascarado" com o mesmo Nível que o Nível original deste monstro, mas com um nome diferente. (Esta Invocação-Especial é considerada uma Invocação-Especial com "Mudar a Máscara".)

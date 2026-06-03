@@ -1,0 +1,6 @@
+Nome: Rabidragon
+Quantidade no deck: 1
+Tipo: Monster / Dragon
+
+Descricao:
+''Esse é um dragão mutante em forma de bola de neve, com orelhas gigantes e superaudição que habita campos gélidos. É impossível escapar.''

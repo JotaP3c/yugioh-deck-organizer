@@ -1,0 +1,6 @@
+Nome: Stamping Destruction
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Se você controlar um monstro Dragão: escolha 1 Magia/Armadilha no campo; destrua o alvo e, se isso acontecer, cause 500 de dano ao seu controlador.

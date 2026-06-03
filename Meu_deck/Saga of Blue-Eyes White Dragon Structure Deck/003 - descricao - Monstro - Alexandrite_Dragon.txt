@@ -1,0 +1,6 @@
+Nome: Alexandrite Dragon
+Quantidade no deck: 1
+Tipo: Monster / Dragon
+
+Descricao:
+''Muitas das joias perdidas dos czares podem ser encontradas nas escamas desse precioso dragão. Seu criadores continuam um mistério, assim como a forma como eles adquiriram os tesouros imperiais. Mas quem quer que encontre esse dragão terá encontrado o pote de ouro… sabendo disso ou não.''

@@ -1,0 +1,6 @@
+Nome: H - Heated Heart
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Escolha 1 monstro com a face para cima que você controla; até o final deste turno, ele ganha 500 de ATK e, se ele atacar um monstro em Posição de Defesa, cause dano de batalha perfurante ao seu oponente.

@@ -1,0 +1,6 @@
+Nome: Kaibaman
+Quantidade no deck: 1
+Tipo: Monster / Warrior / Effect
+
+Descricao:
+Você pode oferecer este card como Tributo; Invoque por Invocação-Especial 1 "Dragão Branco de Olhos Azuis" da sua mão.

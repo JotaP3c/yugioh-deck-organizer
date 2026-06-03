@@ -1,0 +1,6 @@
+Nome: Foolish Burial
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Envie 1 monstro do seu Deck para o Cemitério.

@@ -1,0 +1,6 @@
+Nome: Gold Sarcophagus
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Bana, com a face para cima, 1 card do seu Deck. Durante sua 2ª Fase de Apoio depois da ativação deste card, adicione esse card à mão.

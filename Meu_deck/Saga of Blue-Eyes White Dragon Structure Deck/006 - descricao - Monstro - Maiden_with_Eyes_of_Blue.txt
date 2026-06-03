@@ -1,0 +1,6 @@
+Nome: Maiden with Eyes of Blue
+Quantidade no deck: 1
+Tipo: Monster / Spellcaster / Tuner / Effect
+
+Descricao:
+Quando este card for alvo de um ataque: você pode negar o ataque e, se isso acontecer, mude a posição de batalha deste card e, depois, você pode Invocar por Invocação-Especial 1 "Dragão Branco de Olhos Azuis" da sua mão, Deck ou Cemitério. Durante o turno de qualquer duelista, quando um card ou efeito que escolha este card com a face para cima como alvo for ativado: você pode Invocar por Invocação-Especial 1 "Dragão Branco de Olhos Azuis" da sua mão, Deck ou Cemitério. Você só pode usar 1 efeito de "Donzela com Azul nos Olhos" por turno e apenas uma vez por turno.

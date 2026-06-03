@@ -1,0 +1,8 @@
+Nome: Branded in Red
+Quantidade no deck: 1
+Tipo: Spell / Quick-Play
+
+Descricao:
+Escolha 1 monstro "Despia" ou "Caído de Arbaz" no seu Cemitério; adicione-o à sua mão e, depois, você pode aplicar o seguinte efeito.
+● Invoque por Invocação-Fusão 1 Monstro de Fusão de Nível 8 ou mais do seu Deck Adicional, ao banir as Matérias de Fusão listadas nele da sua mão ou do campo, mas ele não pode atacar diretamente neste turno.
+Você só pode ativar 1 "Marcado em Vermelho" por turno.

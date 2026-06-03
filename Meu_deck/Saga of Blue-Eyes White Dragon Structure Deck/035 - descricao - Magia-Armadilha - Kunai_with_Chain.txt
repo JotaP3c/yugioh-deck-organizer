@@ -1,0 +1,8 @@
+Nome: Kunai with Chain
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Ative 1 ou os dois efeitos abaixo (simultaneamente).
+● Quando um monstro do oponente declarar um ataque: escolha o monstro atacante; mude o alvo para a Posição de Defesa.
+● Escolha 1 monstro com a face para cima que você controla; equipe este card no alvo. Ele ganha 500 de ATK.

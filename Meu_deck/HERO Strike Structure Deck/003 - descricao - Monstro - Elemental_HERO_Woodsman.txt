@@ -1,0 +1,6 @@
+Nome: Elemental HERO Woodsman
+Quantidade no deck: 1
+Tipo: Monster / Warrior / Effect
+
+Descricao:
+Uma vez por turno, durante sua Fase de Apoio: você pode adicionar 1 "Polimerização" do seu Deck ou Cemitério à sua mão.

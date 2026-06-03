@@ -1,0 +1,6 @@
+Nome: Master with Eyes of Blue
+Quantidade no deck: 1
+Tipo: Monster / Spellcaster / Tuner / Effect
+
+Descricao:
+Quando este card for Invocado por Invocação-Normal: você pode escolher 1 Regulador de LUZ de Nível 1 no seu Cemitério; adicione-o à sua mão. Você pode embaralhar este card do seu Cemitério no Deck e, depois, escolher 1 Monstro de Efeito que você controla; envie-o para o Cemitério e, se isso acontecer, Invoque por Invocação-Especial 1 monstro "Olhos Azuis" do seu Cemitério, que não seja o monstro enviado. Você só pode usar este efeito de "Mestre com Azul nos Olhos" uma vez por turno.

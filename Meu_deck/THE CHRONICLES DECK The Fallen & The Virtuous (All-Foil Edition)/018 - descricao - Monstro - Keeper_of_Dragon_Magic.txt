@@ -1,0 +1,6 @@
+Nome: Keeper of Dragon Magic
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Effect
+
+Descricao:
+Se este card for Invocado por Invocação-Normal ou Especial: você pode descartar 1 card; adicione 1 Card de Magia Normal "Polimerização" ou Card de Magia Normal "Fusão" do seu Deck à sua mão. Você pode revelar 1 Monstro de Fusão no seu Deck Adicional; Invoque por Invocação-Especial 1 das Matérias de Fusão cujo nome esteja especificamente listado nesse monstro no seu Cemitério, com a face para baixo em Posição de Defesa. Você só pode usar cada efeito de "Defensor da Magia do Dragão" uma vez por turno. Você não pode Invocar monstros do Deck Adicional por Invocação-Especial, exceto Monstros de Fusão, no turno em que ativar qualquer um dos efeitos deste card.

@@ -1,0 +1,6 @@
+Nome: Branded Fusion
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Invoque por Invocação-Fusão do seu Deck Adicional 1 Monstro de Fusão que mencione "Caído de Arbaz" como matéria, usando 2 monstros da sua mão, do Deck ou do campo como matéria. Você não pode Invocar por Invocação-Especial do Deck Adicional, exceto Monstros de Fusão, no turno em que ativar este card. Você só pode ativar 1 "Fusão do Marcado" por turno.

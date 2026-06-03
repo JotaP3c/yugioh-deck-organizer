@@ -1,0 +1,6 @@
+Nome: Masked HERO Divine Wind
+Quantidade no deck: 1
+Tipo: Monster / Warrior / Fusion / Effect
+
+Descricao:
+Deve ser Invocado por Invocação-Especial com "Mudar a Máscara" e não pode ser Invocado por Invocação-Especial de nenhuma outra forma. Não pode ser destruído em batalha. Seu oponente só pode atacar com 1 monstro durante cada Fase de Batalha. Quando este card destruir um monstro do oponente em batalha e enviá-lo para o Cemitério: você pode comprar 1 card.

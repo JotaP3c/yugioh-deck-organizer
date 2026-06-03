@@ -1,0 +1,6 @@
+Nome: Elemental HERO Wildheart
+Quantidade no deck: 1
+Tipo: Monster / Warrior / Effect
+
+Descricao:
+Não é afetado por efeitos de Armadilha.

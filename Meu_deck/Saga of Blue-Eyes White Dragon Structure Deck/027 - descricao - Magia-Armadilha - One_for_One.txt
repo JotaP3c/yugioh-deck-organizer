@@ -1,0 +1,6 @@
+Nome: One for One
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Envie 1 monstro da sua mão para o Cemitério; Invoque por Invocação-Especial 1 monstro de Nível 1 da sua mão ou do Deck.

@@ -1,0 +1,6 @@
+Nome: The Warrior Returning Alive
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Escolha 1 monstro Guerreiro no seu Cemitério; adicione o alvo à sua mão.

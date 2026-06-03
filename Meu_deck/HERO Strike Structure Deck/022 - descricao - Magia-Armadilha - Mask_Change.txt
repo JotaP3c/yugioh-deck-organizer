@@ -1,0 +1,6 @@
+Nome: Mask Change
+Quantidade no deck: 1
+Tipo: Spell / Quick-Play
+
+Descricao:
+Escolha 1 monstro "HERÓI" que você controla; envie-o para o Cemitério e, além disso, depois, se ele deixou o campo por este efeito, Invoque por Invocação-Especial do seu Deck Adicional, 1 monstro "HERÓI Mascarado" com o mesmo Atributo que o monstro enviado tinha quando estava no campo (o Atributo original dele, se ele estava com a face para baixo).

@@ -1,0 +1,6 @@
+Nome: Call of the Haunted
+Quantidade no deck: 1
+Tipo: Trap / Continuous
+
+Descricao:
+Ative este card ao escolher 1 monstro no seu Cemitério; Invoque o alvo por Invocação-Especial em Posição de Ataque. Quando este card deixar o campo, destrua esse monstro. Quando esse monstro for destruído, destrua este card.

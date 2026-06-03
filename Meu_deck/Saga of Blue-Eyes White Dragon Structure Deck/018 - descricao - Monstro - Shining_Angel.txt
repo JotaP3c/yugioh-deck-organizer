@@ -1,0 +1,6 @@
+Nome: Shining Angel
+Quantidade no deck: 2
+Tipo: Monster / Fairy / Effect
+
+Descricao:
+Quando este card for destruído em batalha e enviado para o Cemitério: você pode Invocar por Invocação-Especial 1 monstro de LUZ com 1500 ou menos de ATK do seu Deck, com a face para cima em Posição de Ataque.

@@ -1,0 +1,6 @@
+Nome: Flamvell Guard
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Tuner / Normal
+
+Descricao:
+''Um guardião de Flamvell que comanda o fogo com sua força de vontade. Sua ardente barreira de magma protege suas tropas de invasores.''

@@ -1,0 +1,7 @@
+Nome: Mirrorjade the Iceblade Dragon
+Quantidade no deck: 1
+Tipo: Monster / Wyrm / Fusion / Effect
+
+Descricao:
+"Caído de Arbaz" + 1 Monstro de Fusão, Sincro, Xyz ou Link
+Você só pode controlar 1 "Jadespelho, o Dragão da Lâmina Gélida". Uma vez por turno (Efeito Rápido): você pode enviar 1 Monstro de Fusão do seu Deck Adicional para o Cemitério que mencione "Caído de Arbaz" como matéria; bana 1 monstro no campo e, além disso, este card não pode usar este efeito no próximo turno. Se este card Invocado por Invocação-Fusão sob o controle do seu dono deixar o campo devido a um card do oponente: você pode destruir todos os monstros que seu oponente controla durante a Fase Final deste turno.

@@ -1,0 +1,6 @@
+Nome: Damage Condenser
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Quando você sofrer dano de batalha: descarte 1 card; Invoque por Invocação-Especial em Posição de Ataque 1 monstro do seu Deck com ATK igual ou menor que o dano de batalha que você sofreu.

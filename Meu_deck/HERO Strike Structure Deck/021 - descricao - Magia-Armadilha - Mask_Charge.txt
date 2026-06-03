@@ -1,0 +1,6 @@
+Nome: Mask Charge
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Escolha 1 monstro "HERÓI" e 1 Card de Magia Rápida "Mudar" no seu Cemitério; adicione-os à sua mão.

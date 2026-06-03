@@ -1,0 +1,6 @@
+Nome: Blue-Eyes Chaos MAX Dragon
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Ritual / Effect
+
+Descricao:
+Você pode Invocar este card por Invocação-Ritual com "Forma do Caos". Deve ser Invocado por Invocação-Ritual. Seu oponente não pode escolher este card como alvo de efeitos de card e, além disso, ele não pode ser destruído pelos efeitos de card do seu oponente. Se este card atacar um monstro em Posição de Defesa, cause o dobro de dano de batalha perfurante.

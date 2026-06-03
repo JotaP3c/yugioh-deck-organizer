@@ -1,0 +1,6 @@
+Nome: Elemental HERO Neos
+Quantidade no deck: 1
+Tipo: Monster / Warrior / Normal
+
+Descricao:
+''Um novo HERÓI do Elemento surgiu do Neoespaço! Quando ele inicia uma Fusão de Contato com um Neoespacial, seus poderes desconhecidos vêm à tona''

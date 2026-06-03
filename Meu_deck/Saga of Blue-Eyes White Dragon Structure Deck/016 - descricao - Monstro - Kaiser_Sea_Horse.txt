@@ -1,0 +1,6 @@
+Nome: Kaiser Sea Horse
+Quantidade no deck: 1
+Tipo: Monster / Sea Serpent / Effect
+
+Descricao:
+Este card pode ser considerado como 2 Tributos para a Invocação-Tributo de um monstro de LUZ.

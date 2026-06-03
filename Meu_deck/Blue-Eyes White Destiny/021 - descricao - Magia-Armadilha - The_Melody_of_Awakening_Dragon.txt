@@ -1,0 +1,6 @@
+Nome: The Melody of Awakening Dragon
+Quantidade no deck: 2
+Tipo: Spell / Normal
+
+Descricao:
+Descarte 1 card; adicione até 2 monstros Dragão com 3000 ou mais de ATK e 2500 ou menos de DEF do seu Deck à sua mão.

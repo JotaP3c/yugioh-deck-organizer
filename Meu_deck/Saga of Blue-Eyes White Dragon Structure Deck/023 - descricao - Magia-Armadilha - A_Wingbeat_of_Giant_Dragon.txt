@@ -1,0 +1,6 @@
+Nome: A Wingbeat of Giant Dragon
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Devolva 1 monstro do Tipo Dragão de Nível 5 ou mais que você controla para a mão e, se isso acontecer, destrua todos os Cards de Magia e Armadilha no campo.

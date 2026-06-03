@@ -1,0 +1,6 @@
+Nome: Elemental HERO Voltic
+Quantidade no deck: 1
+Tipo: Monster / Thunder / Effect
+
+Descricao:
+Quando este card causar dano de batalha ao seu oponente: você pode escolher 1 dos seus monstros "HERÓI do Elemento" banidos; Invoque o alvo por Invocação-Especial.

@@ -1,0 +1,8 @@
+Nome: Contrast HERO Chaos
+Quantidade no deck: 1
+Tipo: Monster / Warrior / Fusion / Effect
+
+Descricao:
+2 monstros "HERÓI Mascarado"
+(Este card é tratado como um card "HERÓI do Elemento".)
+Deve ser Invocado por Invocação-Fusão e não pode ser Invocado por Invocação-Especial de nenhuma outra forma. Enquanto estiver com a face para cima no campo, este card também é de Atributo LUZ. Uma vez por turno, durante o turno de qualquer duelista: você pode escolher 1 card com a face para cima no campo; negue os efeitos do alvo até o final deste turno.

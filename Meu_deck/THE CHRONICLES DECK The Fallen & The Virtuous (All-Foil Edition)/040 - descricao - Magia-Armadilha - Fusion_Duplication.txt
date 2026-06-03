@@ -1,0 +1,6 @@
+Nome: Fusion Duplication
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Escolha 1 Magia Normal ou Rápida "Fusão" ou "Polimerização" no Cemitério de qualquer duelista; bana essa Magia e, depois, aplique o efeito dessa Magia quando esse card for ativado. Você só pode ativar 1 "Duplicação de Fusão" por turno.

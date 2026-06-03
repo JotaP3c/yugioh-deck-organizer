@@ -1,0 +1,6 @@
+Nome: Dragonic Tactics
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Ofereça como Tributo 2 monstros do Tipo Dragão; Invoque por Invocação-Especial do seu Deck 1 monstro do Tipo Dragão de Nível 8.

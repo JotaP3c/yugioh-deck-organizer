@@ -1,0 +1,6 @@
+Nome: Trade-In
+Quantidade no deck: 2
+Tipo: Spell / Normal
+
+Descricao:
+Descarte 1 monstro de Nível 8; compre 2 cards.

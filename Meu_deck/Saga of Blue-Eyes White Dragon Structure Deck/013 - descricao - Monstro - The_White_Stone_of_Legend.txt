@@ -1,0 +1,6 @@
+Nome: The White Stone of Legend
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Tuner / Effect
+
+Descricao:
+Se este card for enviado para o Cemitério: adicione 1 "Dragão Branco de Olhos Azuis" do seu Deck à sua mão.

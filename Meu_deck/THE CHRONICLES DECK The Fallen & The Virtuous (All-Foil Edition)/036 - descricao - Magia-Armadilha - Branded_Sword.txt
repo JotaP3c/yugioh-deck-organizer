@@ -1,0 +1,6 @@
+Nome: Branded Sword
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Bana qualquer número de Magias/Armadilhas "Marcado" do seu Cemitério; Invoque por Invocação-Especial esse número de "Ficha de Lâmina Gélida" (Dragão/TREVAS/Nível 8/ATK 2500/DEF 2000). Você pode banir este card do seu Cemitério e, depois, escolha 1 dos seus monstros banidos que seja "Caído de Arbaz" ou que o mencione; adicione esse monstro à sua mão. Você só pode usar 1 efeito de "Espada do Marcado" por turno e apenas uma vez por turno.

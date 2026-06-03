@@ -1,0 +1,7 @@
+Nome: Blue-Eyes Spirit Dragon
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Synchro / Effect
+
+Descricao:
+1 Regulador + 1 ou mais monstros "Olhos Azuis" não-Reguladores (exceto "Donzela de Olhos Azuis")
+Nenhum duelista pode Invocar 2 ou mais monstros por Invocação-Especial ao mesmo tempo. Uma vez por turno, durante o turno de qualquer duelista, quando um efeito de um card no Cemitério for ativado: você pode negar a ativação. Durante o turno de qualquer duelista: você pode oferecer este card Invocado por Invocação-Sincro como Tributo; Invoque por Invocação-Especial 1 Monstro Sincro de LUZ do Tipo Dragão do seu Deck Adicional em Posição de Defesa, exceto "Dragão Espírito de Olhos Azuis", mas destrua-o durante a Fase Final deste turno.

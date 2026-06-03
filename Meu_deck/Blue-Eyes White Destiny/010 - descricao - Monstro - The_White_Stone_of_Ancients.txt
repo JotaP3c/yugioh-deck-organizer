@@ -1,0 +1,6 @@
+Nome: The White Stone of Ancients
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Tuner / Effect
+
+Descricao:
+Uma vez por turno, durante a Fase Final, se este card estiver no Cemitério porque foi enviado para lá neste turno: você pode Invocar por Invocação-Especial 1 monstro "Olhos Azuis" do seu Deck. Você pode banir este card do seu Cemitério e, depois, escolher 1 monstro "Olhos Azuis" no seu Cemitério; adicione-o à sua mão. Você só pode usar este efeito de "A Pedra Branca dos Antigos" uma vez por turno.

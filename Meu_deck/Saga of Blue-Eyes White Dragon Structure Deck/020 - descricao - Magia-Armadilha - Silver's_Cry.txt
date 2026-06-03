@@ -1,0 +1,6 @@
+Nome: Silver's Cry
+Quantidade no deck: 1
+Tipo: Spell / Quick-Play
+
+Descricao:
+Escolha 1 Monstro Normal Dragão no seu Cemitério; Invoque o alvo por Invocação-Especial. Você só pode ativar 1 "Choro de Prata" por turno.

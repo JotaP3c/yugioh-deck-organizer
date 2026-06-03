@@ -1,0 +1,6 @@
+Nome: Hero Signal
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Quando um monstro que você controla for destruído em batalha e enviado para o Cemitério: Invoque por Invocação-Especial 1 monstro "HERÓI do Elemento" de Nível 4 ou menos da sua mão ou do Deck.

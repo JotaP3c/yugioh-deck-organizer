@@ -1,0 +1,6 @@
+Nome: Divine Dragon Apocralyph
+Quantidade no deck: 1
+Tipo: Monster / Dragon / Effect
+
+Descricao:
+Uma vez por turno: você pode descartar 1 card e, depois, escolher 1 monstro do Tipo Dragão no seu Cemitério; adicione o alvo à sua mão.

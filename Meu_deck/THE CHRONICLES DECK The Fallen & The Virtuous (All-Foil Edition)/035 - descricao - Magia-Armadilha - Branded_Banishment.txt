@@ -1,0 +1,8 @@
+Nome: Branded Banishment
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Escolha 1 monstro "Despia" ou 1 Monstro de Fusão de Nível 8 ou mais no seu Cemitério; Invoque-o por Invocação-Especial e, depois, você pode aplicar este efeito.
+● Invoque por Invocação-Fusão 1 Monstro de Fusão de Nível 8 ou mais do seu Deck Adicional, ao banir Matérias de Fusão listadas nele de qualquer campo.
+Você só pode ativar 1 "Banimento Marcado" por turno.

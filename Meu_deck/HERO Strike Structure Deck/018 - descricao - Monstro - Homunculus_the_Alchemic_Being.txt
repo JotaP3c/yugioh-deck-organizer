@@ -1,0 +1,6 @@
+Nome: Homunculus the Alchemic Being
+Quantidade no deck: 1
+Tipo: Monster / Plant / Effect
+
+Descricao:
+Uma vez por turno: você pode mudar o Atributo deste card.
