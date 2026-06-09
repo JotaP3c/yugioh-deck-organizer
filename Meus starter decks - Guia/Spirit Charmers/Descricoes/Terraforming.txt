@@ -1,0 +1,6 @@
+Nome: Terraforming
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Adicione 1 Magia de Campo do seu Deck à sua mão.

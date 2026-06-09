@@ -1,0 +1,76 @@
+# Como jogar e combos - Blue-Eyes White Destiny
+
+## Ideia do deck
+
+Este deck gira em torno de colocar "Blue-Eyes White Dragon" em campo ou no Cemiterio, usar buscadores para encontrar as pecas certas e transformar esses monstros grandes em pressoes constantes. Ele tambem tem cartas modernas de interrupcao, como "Ash Blossom & Joyous Spring", "Effect Veiler", "Nibiru, the Primal Being" e "Infinite Impermanence", para impedir que o oponente jogue livremente.
+
+O plano principal e simples:
+
+1. Acessar "Blue-Eyes White Dragon" ou monstros que o mencionem.
+2. Encher a mao ou o Cemiterio com recursos.
+3. Invocar monstros fortes do Deck Adicional.
+4. Proteger o campo com armadilhas como "True Light", "Destined Rivals" e "The Ultimate Creature of Destruction".
+
+## Cartas importantes
+
+- "Blue-Eyes White Dragon": a carta base do deck. Varias cartas precisam dela na mao, no campo ou no Cemiterio.
+- "Sage with Eyes of Blue": uma das melhores cartas iniciais. Ajuda a buscar Tuner de LUZ de Nivel 1 e pode transformar um monstro de Efeito em um "Blue-Eyes" vindo do Deck.
+- "The White Stone of Legend": quando vai para o Cemiterio, busca "Blue-Eyes White Dragon".
+- "The White Stone of Ancients": no fim do turno, pode trazer um monstro "Blue-Eyes" do Deck.
+- "Dictator of D.": ajuda a colocar "Blue-Eyes White Dragon" no Cemiterio e facilita Invocacoes Especiais.
+- "The Melody of Awakening Dragon": descarta uma carta e busca dragoes grandes, normalmente "Blue-Eyes Alternative White Dragon", "Blue-Eyes Chaos MAX Dragon" ou "Blue-Eyes Chaos Dragon".
+- "Trade-In": compra cartas descartando monstros de Nivel 8. E excelente quando voce tem "Blue-Eyes" sobrando na mao.
+- "Ultimate Fusion": transforma seus "Blue-Eyes" em Fusoes e ainda pode limpar cartas do oponente.
+- "True Light": mantem pressao, trazendo "Blue-Eyes White Dragon" ou buscando cartas que mencionam ele.
+
+## Como jogar os primeiros turnos
+
+Se voce abrir com "Sage with Eyes of Blue", use-o para procurar uma pedra ou outra peca de suporte. Depois tente levar "Blue-Eyes White Dragon" para a mao ou Cemiterio.
+
+Se abrir com "The Melody of Awakening Dragon", descarte uma carta que goste de estar no Cemiterio, como uma Pedra Branca, e busque os dragoes grandes.
+
+Se tiver "Trade-In" e um monstro de Nivel 8, use para comprar e acelerar. Evite descartar a unica copia de uma carta que voce precisa para o combo naquele turno.
+
+Se estiver indo primeiro, priorize terminar com interrupcao: "Blue-Eyes Spirit Dragon", "True Light", "Infinite Impermanence", "Effect Veiler" ou "Ash Blossom & Joyous Spring".
+
+Se estiver indo segundo, procure quebrar o campo com monstros grandes, "Ultimate Fusion", "Blue-Eyes Alternative White Dragon" e ataques fortes.
+
+## Combos basicos
+
+### Combo 1 - Melody para acessar os dragoes
+
+1. Ative "The Melody of Awakening Dragon".
+2. Descarte uma carta, de preferencia uma Pedra Branca ou um "Blue-Eyes" que possa ser reaproveitado.
+3. Busque "Blue-Eyes Alternative White Dragon" e outro dragao grande.
+4. Revele "Blue-Eyes White Dragon" para Invocar "Blue-Eyes Alternative White Dragon".
+5. Use o Alternative para remover uma ameaca ou como material para Fusão, Sincro, Xyz ou Link.
+
+### Combo 2 - Sage com Pedra Branca
+
+1. Invoque "Sage with Eyes of Blue".
+2. Busque "The White Stone of Ancients" ou "The White Stone of Legend".
+3. Use uma carta como "Trade-In", "Mausoleum of White" ou efeito de suporte para mandar a Pedra ao Cemiterio.
+4. "The White Stone of Legend" adiciona "Blue-Eyes White Dragon" a mao.
+5. "The White Stone of Ancients" prepara uma Invocacao Especial de "Blue-Eyes" no fim do turno.
+
+### Combo 3 - Ultimate Fusion
+
+1. Coloque "Blue-Eyes White Dragon" no campo ou Cemiterio.
+2. Ative "Ultimate Fusion" no momento certo.
+3. Use os materiais disponiveis para Invocar uma Fusão como "Blue-Eyes Tyrant Dragon", "Blue-Eyes Twin Burst Dragon", "Neo Blue-Eyes Ultimate Dragon" ou "Blue-Eyes Ultimate Dragon".
+4. Aproveite a Fusão para atacar forte e pressionar o oponente.
+
+### Combo 4 - Campo defensivo com True Light
+
+1. Prepare "Blue-Eyes White Dragon" no Cemiterio.
+2. Ative "True Light".
+3. Use "True Light" para trazer "Blue-Eyes White Dragon" ou acessar cartas que mencionam ele.
+4. Combine com "Destined Rivals" para negar efeitos do campo do oponente.
+
+## Dicas para iniciantes
+
+- Nem sempre vale baixar todos os monstros grandes de uma vez. Guarde recurso para o proximo turno.
+- "Blue-Eyes Chaos MAX Dragon" e otimo para finalizar partidas, mas precisa de "Chaos Form".
+- Use as hand traps no ponto certo: normalmente quando o oponente busca, compra, envia carta do Deck ou tenta iniciar o combo.
+- "Blue-Eyes Spirit Dragon" e muito bom indo primeiro, porque atrapalha jogadas de Cemiterio e pode se trocar por outro Dragao Sincro.
+- Cuidado com "True Light": se ela sair do campo, pode destruir seus monstros. Use com planejamento.

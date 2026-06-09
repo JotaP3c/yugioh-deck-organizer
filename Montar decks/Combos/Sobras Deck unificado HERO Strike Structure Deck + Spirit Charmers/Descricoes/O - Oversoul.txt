@@ -1,0 +1,6 @@
+Nome: O - Oversoul
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Escolha 1 Monstro Normal "HERÓI do Elemento" no seu Cemitério; Invoque o alvo por Invocação-Especial.

@@ -1,0 +1,6 @@
+Nome: Polymerization
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Invoque por Invocação-Fusão 1 Monstro de Fusão do seu Deck Adicional, usando monstros da sua mão ou do campo como Matéria de Fusão.

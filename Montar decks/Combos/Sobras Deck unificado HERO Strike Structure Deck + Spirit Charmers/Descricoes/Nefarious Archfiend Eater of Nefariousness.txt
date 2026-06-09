@@ -1,0 +1,6 @@
+Nome: Nefarious Archfiend Eater of Nefariousness
+Quantidade no deck: 1
+Tipo: Monster / Beast / Effect
+
+Descricao:
+Você só pode controlar 1 "Arquidemônio Nefário, o Comedor da Perversidade". Se você controlar um monstro Mago, você pode Invocar este card por Invocação-Especial (da sua mão). Uma vez por turno, durante a Fase Final do seu oponente, se este card estiver no seu Cemitério: você pode escolher 1 monstro com a face para cima que você controla; destrua-o e, se isso acontecer, Invoque este card por Invocação-Especial.

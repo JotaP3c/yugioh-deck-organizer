@@ -1,0 +1,6 @@
+Nome: R - Righteous Justice
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Destrua Magias/Armadilhas no campo igual ao número de cards "HERÓI do Elemento" que você controla.

@@ -1,0 +1,6 @@
+Nome: Wynn the Wind Charmer
+Quantidade no deck: 1
+Tipo: Monster / Spellcaster / Flip / Effect
+
+Descricao:
+VIRE: Escolha 1 monstro de VENTO que seu oponente controla; tome o controle do alvo enquanto este card estiver com a face para cima no campo.

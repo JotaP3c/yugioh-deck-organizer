@@ -1,0 +1,6 @@
+Nome: Compulsory Evacuation Device
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Escolha 1 monstro no campo; devolva o alvo para a mão.

@@ -1,0 +1,6 @@
+Nome: E - Emergency Call
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Adicione 1 monstro "HERÓI do Elemento" do seu Deck à sua mão.

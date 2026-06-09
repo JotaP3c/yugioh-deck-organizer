@@ -1,0 +1,6 @@
+Nome: Dark Ruler No More
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Até o final deste turno, negue os efeitos de todos os monstros com a face para cima que seu oponente controla atualmente e, além disso, pelo resto deste turno depois que este card resolver, seu oponente não sofre dano. Nenhum duelista pode ativar efeitos de monstro em resposta à ativação deste card.

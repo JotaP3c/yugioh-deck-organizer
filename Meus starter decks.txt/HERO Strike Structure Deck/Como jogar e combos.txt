@@ -1,0 +1,80 @@
+# Como jogar e combos - HERO Strike Structure Deck
+
+## Ideia do deck
+
+Este deck usa monstros "Elemental HERO" e cartas "Mask Change" para transformar seus HERO em "Masked HERO" do Deck Adicional. O objetivo e montar pressao com monstros HERO, buscar as cartas certas e trocar um monstro em campo por uma Fusão mais forte no momento certo.
+
+O plano principal e:
+
+1. Buscar ou Invocar "Elemental HERO Shadow Mist".
+2. Acessar "Mask Change" ou uma carta HERO importante.
+3. Fazer "Masked HERO Dark Law", "Masked HERO Koga" ou "Masked HERO Divine Wind".
+4. Usar Fusoes e cartas de suporte para manter vantagem.
+
+## Cartas importantes
+
+- "Elemental HERO Shadow Mist": uma das melhores cartas do deck. Ajuda a encontrar "Mask Change" ou outro HERO.
+- "Mask Change": transforma um HERO em um "Masked HERO" com o mesmo Atributo.
+- "Mask Change II": versao alternativa que tambem permite acessar Masked HERO com custo.
+- "Mask Charge": recupera recurso HERO e "Change" do Cemiterio.
+- "E - Emergency Call": busca Elemental HERO.
+- "Reinforcement of the Army": busca Guerreiro de Nivel baixo.
+- "A Hero Lives": pode trazer HERO direto do Deck quando voce nao controla monstro.
+- "Miracle Fusion": usa recursos do campo ou Cemiterio para fazer Fusão Elemental HERO.
+- "Masked HERO Dark Law": excelente contra decks que dependem de Cemiterio e buscas.
+
+## Como jogar os primeiros turnos
+
+Procure acesso a "Elemental HERO Shadow Mist". Se ela for Invocada por Invocacao Especial, costuma ajudar a encontrar "Mask Change". Se for mandada ao Cemiterio, ajuda a buscar outro HERO.
+
+Se tiver "Mask Change", pense antes de ativar. Muitas vezes e melhor esperar o oponente mirar seu monstro com efeito ou esperar ele iniciar uma jogada importante.
+
+Se abrir com "E - Emergency Call" ou "Reinforcement of the Army", escolha o HERO que completa sua mao. Nem sempre o maior ATK e a melhor escolha.
+
+Se estiver indo primeiro, "Masked HERO Dark Law" e uma das melhores opcoes para atrapalhar o oponente.
+
+## Combos basicos
+
+### Combo 1 - Shadow Mist para Mask Change
+
+1. Invoque "Elemental HERO Shadow Mist" por Invocacao Especial.
+2. Busque "Mask Change".
+3. Ative "Mask Change" usando Shadow Mist.
+4. Invoque "Masked HERO Dark Law".
+5. Use Dark Law para dificultar buscas e Cemiterio do oponente.
+
+### Combo 2 - A Hero Lives iniciando jogada
+
+1. Se voce nao controla monstros, ative "A Hero Lives".
+2. Traga "Elemental HERO Shadow Mist" do Deck.
+3. Busque "Mask Change".
+4. Transforme Shadow Mist em "Masked HERO Dark Law" ou guarde "Mask Change" para responder ao oponente.
+
+### Combo 3 - Mask Change como protecao
+
+1. Controle um HERO em campo.
+2. Espere o oponente tentar destruir, negar ou devolver esse monstro.
+3. Responda com "Mask Change".
+4. O alvo sai do campo e voce Invoca um Masked HERO, fazendo o efeito do oponente perder valor.
+
+### Combo 4 - Miracle Fusion no meio ou fim do jogo
+
+1. Depois de usar varios HERO, deixe materiais no Cemiterio.
+2. Ative "Miracle Fusion".
+3. Bana os materiais corretos.
+4. Invoque uma Fusão Elemental HERO, como "Elemental HERO Great Tornado", quando os materiais permitirem.
+
+### Combo 5 - Recuperar recursos com Mask Charge
+
+1. Use "Mask Change" em um HERO.
+2. Depois que recursos forem ao Cemiterio, ative "Mask Charge".
+3. Recupere um HERO e uma carta "Change".
+4. Prepare uma nova Fusão no proximo turno.
+
+## Dicas para iniciantes
+
+- "Masked HERO Dark Law" e muito forte, mas precisa ser protegido.
+- Use "Mask Change" no turno do oponente quando isso atrapalhar mais a jogada dele.
+- "Pot of Duality" ajuda a encontrar pecas, mas observe as restricoes da carta antes de planejar Invocacoes Especiais.
+- "Hero Blast", "Bottomless Trap Hole" e "Compulsory Evacuation Device" ajudam a controlar o campo enquanto voce prepara suas Fusoes.
+- O deck ganha quando transforma monstros pequenos em ameacas maiores sem gastar muitas cartas.

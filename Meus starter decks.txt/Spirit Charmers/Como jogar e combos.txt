@@ -1,0 +1,80 @@
+# Como jogar e combos - Spirit Charmers
+
+## Ideia do deck
+
+Este deck usa monstros Spellcaster, cartas "Charmer", monstros "Familiar-Possessed" e magias/armadilhas "Possessed" para controlar o jogo aos poucos. Ele nao tenta vencer em um unico combo grande; a ideia e proteger seus monstros, negar jogadas importantes e ganhar vantagem enquanto ataca com monstros fortalecidos.
+
+Importante: os "Token" listados no produto devem ficar separados. Eles nao sao embaralhados no Main Deck como cartas normais.
+
+O plano principal e:
+
+1. Colocar um Spellcaster em campo.
+2. Ativar cartas de suporte como "Awakening of the Possessed", "Unpossessed" e "Possessed Partnerships".
+3. Usar campos como "Grand Spiritual Art - Ichirin" ou "Secret Village of the Spellcasters" para limitar o oponente.
+4. Controlar o jogo com armadilhas e monstros de suporte.
+
+## Cartas importantes
+
+- "Familiar-Possessed - Aussa", "Eria", "Hiita" e "Wynn": principais atacantes do deck.
+- "Aussa the Earth Charmer", "Eria the Water Charmer", "Hiita the Fire Charmer" e "Wynn the Wind Charmer": podem interagir com monstros do oponente conforme o Atributo.
+- "Awakening of the Possessed": fortalece seus monstros e gera compra quando voce Invoca monstros com atributos diferentes.
+- "Unpossessed": protege seus monstros e ajuda a trazer novos Spellcasters.
+- "Possessed Partnerships": revive Spellcaster ou Familiar-Possessed e pode remover carta do campo se voce tiver atributos diferentes.
+- "Spirit Charmers": ajuda a buscar pecas "Charmer" e "Possessed".
+- "Grand Spiritual Art - Ichirin": pode negar o primeiro efeito de monstro do oponente se voce controlar Spellcaster com DEF 1500.
+- "Secret Village of the Spellcasters": pode impedir Magias do oponente se voce controlar Spellcaster e ele nao.
+
+## Como jogar os primeiros turnos
+
+Comece tentando colocar um Spellcaster em campo. Depois, escolha entre controlar com campo ou preparar suporte continuo.
+
+Se tiver "Terraforming" ou "Metaverse", use para acessar "Grand Spiritual Art - Ichirin" ou "Secret Village of the Spellcasters".
+
+Se tiver "Awakening of the Possessed", tente manter monstros de atributos diferentes. Isso melhora seus ataques e pode gerar compra.
+
+Se tiver "Possessed Partnerships", guarde para reviver no momento em que tambem consiga aproveitar a remocao.
+
+## Combos basicos
+
+### Combo 1 - Spirit Charmers busca setup
+
+1. Ative "Spirit Charmers".
+2. Revele ou escolha as pecas que ajudam sua mao atual.
+3. Priorize pegar acesso a "Awakening of the Possessed", "Unpossessed" ou um monstro Charmer/Familiar-Possessed.
+4. Monte um campo com Spellcaster e suporte continuo.
+
+### Combo 2 - Campo de controle com Ichirin
+
+1. Controle um Spellcaster com DEF 1500.
+2. Ative "Grand Spiritual Art - Ichirin".
+3. Use o campo para atrapalhar o primeiro efeito de monstro do oponente.
+4. Proteja seu Spellcaster para manter o bloqueio ativo.
+
+### Combo 3 - Secret Village travando Magias
+
+1. Controle um Spellcaster.
+2. Ative "Secret Village of the Spellcasters".
+3. Se o oponente nao controlar Spellcaster, ele tera dificuldade para usar Magias.
+4. Use isso para ganhar tempo e atacar com seus Familiar-Possessed.
+
+### Combo 4 - Possessed Partnerships para recuperar campo
+
+1. Tenha um Spellcaster ou Familiar-Possessed no Cemiterio.
+2. Ative "Possessed Partnerships".
+3. Reviva o monstro.
+4. Se controlar atributos diferentes, use a carta para remover uma ameaca do campo.
+
+### Combo 5 - Awakening of the Possessed gerando vantagem
+
+1. Ative "Awakening of the Possessed".
+2. Invoque monstros de atributos diferentes.
+3. Aproveite o aumento de ATK e as compras geradas.
+4. Use a vantagem para manter pressao constante.
+
+## Dicas para iniciantes
+
+- Este deck joga melhor quando voce conhece os atributos dos monstros em campo.
+- Nao ataque sem pensar: muitas vezes manter um Spellcaster vivo vale mais do que causar dano.
+- "Raigeki", "Dark Ruler No More", "Book of Eclipse" e "Twin Twisters" ajudam a quebrar campos antes de atacar.
+- "Dimensional Barrier" e "Solemn Warning" sao cartas defensivas fortes; guarde para jogadas importantes.
+- Os Charmers vencem por controle e acumulacao de vantagem, nao por explosao rapida.

@@ -1,0 +1,6 @@
+Nome: Fairy Tail - Luna
+Quantidade no deck: 1
+Tipo: Monster / Spellcaster / Effect
+
+Descricao:
+Quando este card for Invocado por Invocação-Normal: você pode adicionar 1 monstro Mago com 1850 de ATK do seu Deck à sua mão. Uma vez por turno (Efeito Rápido): você pode escolher 1 monstro com a face para cima que seu oponente controla; seu oponente pode enviar 1 card com o nome desse monstro do Deck ou Deck Adicional dele para o Cemitério para negar este efeito, caso contrário, devolva tanto este card como esse monstro para a mão.

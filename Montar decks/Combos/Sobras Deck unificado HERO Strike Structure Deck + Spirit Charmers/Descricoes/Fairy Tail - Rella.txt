@@ -1,0 +1,6 @@
+Nome: Fairy Tail - Rella
+Quantidade no deck: 1
+Tipo: Monster / Spellcaster / Effect
+
+Descricao:
+Nenhum duelista pode escolher monstros no campo como alvo de Cards de Magia ou seus efeitos, exceto este. Uma vez por turno: você pode descartar 1 Magia; equipe 1 Magia de Equipamento da sua mão, do Deck ou do Cemitério a este card, mas devolva essa Magia de Equipamento para a mão durante a Fase Final.

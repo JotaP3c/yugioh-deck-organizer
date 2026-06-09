@@ -1,0 +1,6 @@
+Nome: A Hero Lives
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Se você não controlar nenhum monstro com a face para cima: pague metade dos seus PV; Invoque por Invocação-Especial 1 monstro "HERÓI do Elemento" de Nível 4 ou menos do seu Deck.

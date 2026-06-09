@@ -1,0 +1,6 @@
+Nome: Denko Sekka
+Quantidade no deck: 1
+Tipo: Monster / Thunder / Effect
+
+Descricao:
+Não pode ser Invocado por Invocação-Especial. Enquanto você não controlar Magias/Armadilhas Baixadas, nenhum duelista pode Baixar Magias/Armadilhas nem ativar Cards de Magia/Armadilha que estiverem Baixados no campo.

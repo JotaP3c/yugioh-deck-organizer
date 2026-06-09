@@ -1,0 +1,6 @@
+Nome: Elemental HERO Bladedge
+Quantidade no deck: 1
+Tipo: Monster / Warrior / Effect
+
+Descricao:
+Se este card atacar um monstro em Posição de Defesa, cause dano de batalha perfurante.

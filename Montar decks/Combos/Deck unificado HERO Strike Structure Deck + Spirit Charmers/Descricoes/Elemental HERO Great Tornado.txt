@@ -1,0 +1,7 @@
+Nome: Elemental HERO Great Tornado
+Quantidade no deck: 1
+Tipo: Monster / Warrior / Fusion / Effect
+
+Descricao:
+1 monstro "HERÓI do Elemento" + 1 monstro de VENTO
+Deve ser Invocado por Invocação-Fusão e não pode ser Invocado por Invocação-Especial de nenhuma outra forma. Se este card for Invocado por Invocação-Fusão: diminua pela metade o ATK e a DEF de todos os monstros com a face para cima que seu oponente controla atualmente.

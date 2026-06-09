@@ -1,0 +1,81 @@
+# Como jogar e combos - The Fallen & The Virtuous
+
+## Ideia do deck
+
+Este deck mistura "Fallen of Albaz", cartas "Branded", monstros Dogmatika, Despia e Bystial. A ideia e usar Fusoes para controlar o campo, principalmente chegando em monstros como "Mirrorjade the Iceblade Dragon", "Albion the Branded Dragon", "Lubellion the Searing Dragon" e outros monstros do Deck Adicional.
+
+O plano principal e:
+
+1. Acessar "Fallen of Albaz" ou uma carta "Branded".
+2. Fazer Invocaoes-Fusao usando mao, campo, Cemiterio ou Deck, dependendo da carta.
+3. Usar monstros do Deck Adicional como ferramentas: remover cartas, buscar recursos ou preparar o Cemiterio.
+4. Usar Dogmatika e Bystial como controle e pressao extra.
+
+## Cartas importantes
+
+- "Fallen of Albaz": peca central. Muitas Fusoes do deck usam ele como material.
+- "Branded Fusion": uma das melhores cartas do deck. Inicia jogadas de Fusão usando materiais do Deck.
+- "Aluber the Jester of Despia": busca cartas "Branded" importantes.
+- "Blazing Cartesia, the Virtuous": facilita Fusoes durante o turno.
+- "Guiding Quem, the Virtuous": ajuda a enviar ou recuperar pecas ligadas a Albaz.
+- "Dogmatika Ecclesia, the Virtuous": acessa cartas Dogmatika e ajuda a criar vantagem.
+- "Dogmatika Fleurdelis, the Knighted": pressiona e pode negar efeito em campo.
+- "The Bystial Lubellion", "Bystial Magnamhut", "Bystial Saronir" e "Bystial Druiswurm": interagem com monstros de LUZ/TREVAS no Cemiterio e geram corpo em campo.
+- "Nadir Servant" e "Dogmatika Punishment": usam o Deck Adicional como recurso.
+- "Mirrorjade the Iceblade Dragon": grande chefe do deck. Remove monstros e cria uma ameaca constante.
+
+## Como jogar os primeiros turnos
+
+Se abrir com "Branded Fusion", normalmente voce quer transformar essa carta em uma Fusão forte. O caminho mais comum e chegar em "Albion the Branded Dragon" ou "Lubellion the Searing Dragon" e depois em "Mirrorjade the Iceblade Dragon".
+
+Se abrir com "Aluber the Jester of Despia", use-o para buscar uma carta "Branded" que falta na mao.
+
+Se abrir com "Dogmatika Ecclesia, the Virtuous", avalie se precisa buscar uma peca Dogmatika para controle ou manter recursos para depois.
+
+Se abrir com Bystials, segure-os quando o oponente depender de monstros de LUZ ou TREVAS no Cemiterio. Eles sao melhores quando tambem atrapalham o oponente.
+
+## Combos basicos
+
+### Combo 1 - Branded Fusion para Mirrorjade
+
+1. Ative "Branded Fusion".
+2. Use "Fallen of Albaz" como uma das pecas do combo.
+3. Invoque uma Fusão intermediaria, como "Albion the Branded Dragon" ou "Lubellion the Searing Dragon".
+4. Use o efeito da Fusão intermediaria para chegar em "Mirrorjade the Iceblade Dragon".
+5. Guarde a remocao de Mirrorjade para uma carta realmente importante do oponente.
+
+### Combo 2 - Aluber busca a peca certa
+
+1. Invoque "Aluber the Jester of Despia".
+2. Busque uma carta "Branded", normalmente "Branded Fusion" se voce ainda nao tem.
+3. Use a carta buscada para iniciar a linha de Fusão.
+4. Se ja tiver "Branded Fusion", busque uma carta de continuidade, como "Branded Opening", "Branded in Red" ou outra peca que complete sua mao.
+
+### Combo 3 - Cartesia durante o turno
+
+1. Coloque "Blazing Cartesia, the Virtuous" em campo.
+2. Mantenha materiais de Fusão na mao ou no campo.
+3. Use Cartesia no momento em que for melhor: para criar pressao no seu turno ou para responder ao oponente.
+4. Tente transformar a Fusão em uma carta que remova ou gere vantagem.
+
+### Combo 4 - Nadir Servant e Dogmatika
+
+1. Ative "Nadir Servant".
+2. Envie um monstro do Deck Adicional ao Cemiterio.
+3. Busque uma carta Dogmatika.
+4. Use "Dogmatika Ecclesia, the Virtuous", "Dogmatika Fleurdelis, the Knighted" ou "Dogmatika Punishment" para controlar o campo.
+
+### Combo 5 - Bystial como interrupcao
+
+1. Espere existir um monstro de LUZ ou TREVAS no Cemiterio.
+2. Invoque um Bystial banindo esse monstro.
+3. Se possivel, escolha um alvo importante do oponente.
+4. Use o corpo em campo como material, pressao de ataque ou protecao.
+
+## Dicas para iniciantes
+
+- Nao use "Mirrorjade the Iceblade Dragon" em qualquer carta pequena. Espere o alvo que realmente ameaca sua partida.
+- "Branded Fusion" e seu melhor ponto de partida; proteja essa carta quando puder.
+- Nem toda Fusão precisa finalizar a partida. Algumas servem para preparar Cemiterio e buscar recursos.
+- "Super Polymerization" pode quebrar campos dificeis, mas exige conhecer os atributos/tipos dos monstros em campo.
+- As cartas Dogmatika podem travar seu acesso ao Deck Adicional dependendo da linha. Leia a carta antes de decidir a ordem das jogadas.

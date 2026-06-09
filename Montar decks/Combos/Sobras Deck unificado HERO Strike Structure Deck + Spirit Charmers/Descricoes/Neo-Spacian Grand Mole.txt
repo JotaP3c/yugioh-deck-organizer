@@ -1,0 +1,6 @@
+Nome: Neo-Spacian Grand Mole
+Quantidade no deck: 1
+Tipo: Monster / Rock / Effect
+
+Descricao:
+No começo da Etapa de Dano, se este card batalhar um monstro do oponente: você pode devolver o monstro do oponente e este card para a mão.

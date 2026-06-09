@@ -1,6 +1,7 @@
 import html
 import os
 import re
+import shutil
 import unicodedata
 from collections import OrderedDict
 
@@ -10,11 +11,21 @@ import urllib3
 
 ARQUIVO_NOMES_DECK = "nome_deck.txt"
 NOME_ARQUIVO_DECK = "deck.txt"
-PASTA_MEUS_DECKS = "Meu_deck"
-PASTA_CARTAS_AVULSAS = "cartas-avulsas"
-PASTA_DECKS_TXT = "Decks - txt"
+PASTA_MEUS_DECKS = "Meus starter decks - Guia"
+PASTA_CARTAS_AVULSAS = "cartas avulsas"
+PASTA_DECKS_TXT = "Meus starter decks.txt"
+PASTA_DESCRICOES = "Descricoes"
+PASTA_IMAGENS = "Imagens"
 FANDOM_API = "https://yugioh.fandom.com/api.php"
 TIMEOUT_SEGUNDOS = 30
+ARQUIVOS_TXT_SUPORTE = {
+    "deck.txt",
+    "novo deck.txt",
+    "como jogar e combos.txt",
+    "relatorio montagem.txt",
+    "relatorio_montagem.txt",
+    "sobras.txt",
+}
 
 # Uso local/teste: evita falha em redes com certificado corporativo/self-signed.
 VERIFICAR_SSL = False
@@ -26,15 +37,19 @@ HEADERS = {
 
 
 def limpar_nome_pasta(nome):
+    nome = nome.replace("&", "and")
+    nome = re.sub(r"[-_]+", " ", nome)
+    nome = re.sub(r"[()]", "", nome)
     nome = re.sub(r'[\\/*?:"<>|]', "", nome)
     nome = re.sub(r"\s+", " ", nome.strip())
     return nome.rstrip(" .")
 
 
 def limpar_nome_arquivo(nome):
+    nome = nome.replace("_", " ")
     nome = re.sub(r'[\\/*?:"<>|]', "", nome)
-    nome = re.sub(r"\s+", "_", nome.strip())
-    return nome.rstrip("._")
+    nome = re.sub(r"\s+", " ", nome.strip())
+    return nome.rstrip(" .")
 
 
 def nome_exibicao_deck(titulo_deck):
@@ -140,20 +155,35 @@ def deck_esta_organizado(pasta_deck):
     if not os.path.isdir(pasta_deck):
         return False
 
-    arquivos = [
-        arquivo.name
-        for arquivo in os.scandir(pasta_deck)
-        if arquivo.is_file()
-    ]
+    pasta_descricoes = os.path.join(pasta_deck, PASTA_DESCRICOES)
+    pasta_imagens = os.path.join(pasta_deck, PASTA_IMAGENS)
 
-    tem_descricao = any(
-        re.match(r"^\d{3} - descricao - .+\.txt$", nome, re.IGNORECASE)
-        for nome in arquivos
-    )
-    tem_imagem = any(
-        re.match(r"^\d{3} - imagem - .+\.(png|jpg|jpeg|webp|img)$", nome, re.IGNORECASE)
-        for nome in arquivos
-    )
+    if os.path.isdir(pasta_descricoes):
+        tem_descricao = any(
+            arquivo.is_file() and re.search(r"\.txt$", arquivo.name, re.IGNORECASE)
+            for arquivo in os.scandir(pasta_descricoes)
+        )
+    else:
+        tem_descricao = any(
+            arquivo.is_file()
+            and arquivo.name.lower() not in ARQUIVOS_TXT_SUPORTE
+            and re.search(r"\.txt$", arquivo.name, re.IGNORECASE)
+            for arquivo in os.scandir(pasta_deck)
+        )
+
+    if os.path.isdir(pasta_imagens):
+        tem_imagem = any(
+            arquivo.is_file()
+            and re.search(r"\.(png|jpg|jpeg|webp|img)$", arquivo.name, re.IGNORECASE)
+            for arquivo in os.scandir(pasta_imagens)
+        )
+    else:
+        tem_imagem = any(
+            arquivo.is_file()
+            and re.search(r"\.(png|jpg|jpeg|webp|img)$", arquivo.name, re.IGNORECASE)
+            for arquivo in os.scandir(pasta_deck)
+        )
+
     return tem_descricao and tem_imagem
 
 
@@ -637,11 +667,8 @@ def extensao_por_content_type(content_type):
     return ".img"
 
 
-def montar_nome_base(indice, tipo_arquivo, grupo_label, nome_carta):
-    return (
-        f"{indice:03d} - {tipo_arquivo} - "
-        f"{grupo_label} - {limpar_nome_arquivo(nome_carta)}"
-    )
+def montar_nome_base(tipo_arquivo, nome_carta):
+    return limpar_nome_arquivo(nome_carta)
 
 
 def baixar_imagem(nome_carta, imagem_url, pasta_imagens, nome_base):
@@ -732,6 +759,13 @@ def limpar_arquivos_gerados(pasta_imagens):
         return
 
     for arquivo in os.scandir(pasta_imagens):
+        if arquivo.is_dir() and arquivo.name.lower() in {
+            PASTA_DESCRICOES.lower(),
+            PASTA_IMAGENS.lower(),
+        }:
+            shutil.rmtree(arquivo.path)
+            continue
+
         if not arquivo.is_file():
             continue
 
@@ -743,16 +777,24 @@ def limpar_arquivos_gerados(pasta_imagens):
             nome,
             re.IGNORECASE,
         )
+        eh_descricao_nova = re.match(r"^descricao - .+\.txt$", nome, re.IGNORECASE)
         eh_descricao_antiga = nome.endswith(" - descricao.txt")
+        eh_descricao_atual = (
+            re.search(r"\.txt$", nome, re.IGNORECASE)
+            and nome.lower()
+            not in ARQUIVOS_TXT_SUPORTE
+        )
         eh_imagem = re.search(r"\.(png|jpg|jpeg|webp|img)$", nome, re.IGNORECASE)
 
-        if eh_status_antigo or eh_arquivo_ordenado or eh_descricao_antiga or eh_imagem:
+        if eh_status_antigo or eh_arquivo_ordenado or eh_descricao_nova or eh_descricao_antiga or eh_descricao_atual or eh_imagem:
             os.remove(caminho)
 
 
 def baixar_cartas_do_deck(nome_deck, cartas):
-    pasta_imagens = caminho_pasta_imagens(nome_deck)
-    os.makedirs(pasta_imagens, exist_ok=True)
+    pasta_deck = caminho_pasta_imagens(nome_deck)
+    pasta_descricoes = os.path.join(pasta_deck, PASTA_DESCRICOES)
+    pasta_imagens = os.path.join(pasta_deck, PASTA_IMAGENS)
+    os.makedirs(pasta_deck, exist_ok=True)
 
     itens = []
     total_imagens = 0
@@ -782,14 +824,14 @@ def baixar_cartas_do_deck(nome_deck, cartas):
         print("Nenhum detalhe de carta foi encontrado. Pasta mantida sem alteracoes.")
         return
 
-    limpar_arquivos_gerados(pasta_imagens)
+    limpar_arquivos_gerados(pasta_deck)
+    os.makedirs(pasta_descricoes, exist_ok=True)
+    os.makedirs(pasta_imagens, exist_ok=True)
 
-    for indice, item in enumerate(itens_ordenados, start=1):
+    for item in itens_ordenados:
         detalhes = item["detalhes"]
         nome_base = montar_nome_base(
-            indice,
             "descricao",
-            detalhes["grupo_label"],
             item["nome_saida"],
         )
 
@@ -797,19 +839,15 @@ def baixar_cartas_do_deck(nome_deck, cartas):
             item["nome_saida"],
             item["quantidade"],
             detalhes,
-            pasta_imagens,
+            pasta_descricoes,
             nome_base,
         )
         total_descricoes += 1
 
-    offset_imagens = len(itens_ordenados)
-
-    for indice, item in enumerate(itens_ordenados, start=offset_imagens + 1):
+    for item in itens_ordenados:
         detalhes = item["detalhes"]
         nome_base = montar_nome_base(
-            indice,
             "imagem",
-            detalhes["grupo_label"],
             item["nome_saida"],
         )
 

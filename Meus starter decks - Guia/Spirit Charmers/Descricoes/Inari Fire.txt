@@ -1,0 +1,6 @@
+Nome: Inari Fire
+Quantidade no deck: 1
+Tipo: Monster / Pyro / Effect
+
+Descricao:
+Você só pode controlar 1 "Fogo Inari". Se você controlar um monstro Mago, você pode Invocar este card por Invocação-Especial (da sua mão). Uma vez por turno, durante sua próxima Fase de Apoio depois que este card com a face para cima no campo foi destruído por um efeito de card e enviado para o Cemitério: Invoque-o por Invocação-Especial do seu Cemitério.

@@ -1,0 +1,6 @@
+Nome: Raigeki
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Destrua todos os monstros no lado do campo do seu oponente.

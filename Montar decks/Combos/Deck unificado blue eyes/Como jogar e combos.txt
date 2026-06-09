@@ -1,0 +1,93 @@
+# Como jogar e combos - Deck unificado Blue-Eyes
+
+## Ideia do deck
+
+Este deck foi montado juntando as melhores pecas dos dois decks Blue-Eyes informados. O objetivo e acelerar o acesso a "Blue-Eyes White Dragon", colocar Dragoes de Nivel 8 em campo ou no Cemiterio e transformar esses recursos em Fusoes, Sincros, Xyz ou Link do Deck Adicional.
+
+Main Deck: 40 cartas
+Deck Adicional: 11 cartas
+
+## Plano principal
+
+1. Use buscadores como "Sage with Eyes of Blue" e "The Melody of Awakening Dragon" para encontrar as pecas certas.
+2. Coloque "Blue-Eyes White Dragon" na mao, no campo ou no Cemiterio.
+3. Use cartas de compra e descarte, como "Trade-In", para acelerar sem perder recurso.
+4. Termine com monstros grandes e interrupcoes, como "Blue-Eyes Spirit Dragon", "True Light", "Infinite Impermanence", "Effect Veiler" ou "Ash Blossom & Joyous Spring".
+5. Quando tiver abertura, use "Ultimate Fusion" para transformar seus Dragoes em monstros de Deck Adicional e pressionar o oponente.
+
+## Cartas mais importantes
+
+- "Blue-Eyes White Dragon": base do deck. Ele habilita varias cartas e serve como material para as melhores jogadas.
+- "Sage with Eyes of Blue": starter principal. Busca Tuners de LUZ de Nivel 1 e pode transformar um monstro em campo em um Blue-Eyes vindo do Deck.
+- "The White Stone of Legend": quando vai ao Cemiterio, adiciona "Blue-Eyes White Dragon" a mao.
+- "The White Stone of Ancients": prepara Invocacao Especial de um monstro Blue-Eyes no fim do turno.
+- "Dictator of D.": ajuda a enviar "Blue-Eyes White Dragon" para o Cemiterio e facilita presenca de campo.
+- "The Melody of Awakening Dragon": busca Dragoes grandes, principalmente "Blue-Eyes Alternative White Dragon" e monstros Ritual.
+- "Trade-In": compra 2 cartas descartando monstro de Nivel 8. E uma das melhores formas de destravar maos pesadas.
+- "Ultimate Fusion": faz as Fusoes Blue-Eyes e pode remover cartas do oponente quando usada no momento certo.
+- "True Light": mantem a pressao ao trazer "Blue-Eyes White Dragon" ou buscar cartas que o mencionam.
+- "Blue-Eyes Spirit Dragon": bom campo inicial contra decks que usam Cemiterio ou fazem varias Invocacoes simultaneas.
+
+## Como jogar indo primeiro
+
+O foco indo primeiro e montar um campo que atrapalhe o oponente. Busque "Sage with Eyes of Blue", prepare uma Pedra Branca no Cemiterio e tente terminar com pelo menos uma interrupcao.
+
+Boas formas de terminar o turno:
+
+- "Blue-Eyes Spirit Dragon" em campo.
+- "True Light" preparada.
+- "Infinite Impermanence", "Effect Veiler" ou "Ash Blossom & Joyous Spring" na mao.
+- "The Ultimate Creature of Destruction" ou "Destined Rivals" para proteger ou negar.
+
+## Como jogar indo segundo
+
+Indo segundo, procure quebrar o campo adversario e causar muito dano. "Blue-Eyes Alternative White Dragon" ajuda a remover monstros, "Ultimate Fusion" transforma recursos em ameacas maiores e os monstros grandes pressionam por batalha.
+
+Nao gaste todas as cartas de uma vez se o oponente ainda tiver muitas respostas. Primeiro force negacoes, depois use a carta mais importante.
+
+## Combos basicos
+
+### Combo 1 - Melody para abrir jogo
+
+1. Ative "The Melody of Awakening Dragon".
+2. Descarte uma carta que possa ser util no Cemiterio, como uma Pedra Branca ou um Blue-Eyes.
+3. Busque "Blue-Eyes Alternative White Dragon" e outro Dragao grande.
+4. Revele "Blue-Eyes White Dragon" para Invocar "Blue-Eyes Alternative White Dragon".
+5. Use o Alternative para remover uma carta ou como material para o Deck Adicional.
+
+### Combo 2 - Sage com Pedra Branca
+
+1. Invoque "Sage with Eyes of Blue".
+2. Busque "The White Stone of Ancients" ou "The White Stone of Legend".
+3. Envie a Pedra ao Cemiterio com uma carta de descarte, custo ou efeito.
+4. Se for "The White Stone of Legend", adicione "Blue-Eyes White Dragon" a mao.
+5. Se for "The White Stone of Ancients", prepare a Invocacao Especial no fim do turno.
+
+### Combo 3 - Trade-In transforma monstro grande em vantagem
+
+1. Tenha um monstro de Nivel 8 na mao.
+2. Ative "Trade-In".
+3. Descarte o monstro e compre 2 cartas.
+4. Depois tente reaproveitar o monstro descartado com efeitos de reviver ou cartas Blue-Eyes.
+
+### Combo 4 - Ultimate Fusion para finalizar
+
+1. Tenha "Blue-Eyes White Dragon" no campo ou Cemiterio.
+2. Ative "Ultimate Fusion" quando ja souber qual ameaca precisa responder.
+3. Invoque uma Fusão como "Blue-Eyes Tyrant Dragon", "Blue-Eyes Twin Burst Dragon" ou "Neo Blue-Eyes Ultimate Dragon".
+4. Use a Fusão para remover cartas, atacar forte ou fechar a partida.
+
+### Combo 5 - True Light mantendo recurso
+
+1. Prepare "Blue-Eyes White Dragon" no Cemiterio.
+2. Ative "True Light".
+3. Use a armadilha para trazer Blue-Eyes ou acessar uma carta que menciona ele.
+4. Combine com "Destined Rivals" para negar efeitos no campo do oponente.
+
+## Cuidados importantes
+
+- Nao coloque todos os Dragoes grandes em campo se nao for finalizar; guarde recurso para o turno seguinte.
+- "True Light" e forte, mas pode punir voce se sair do campo. Use com cuidado.
+- "Blue-Eyes Chaos MAX Dragon" e excelente para finalizar, mas precisa de "Chaos Form".
+- Use hand traps no ponto em que o oponente mais ganha vantagem: busca, compra, envio do Deck ou Invocacao chave.
+- Se a mao vier pesada demais, priorize "Trade-In" e cartas que descartam para transformar monstros grandes em novas cartas.

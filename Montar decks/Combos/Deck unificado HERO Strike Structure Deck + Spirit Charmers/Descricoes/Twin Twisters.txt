@@ -1,0 +1,6 @@
+Nome: Twin Twisters
+Quantidade no deck: 1
+Tipo: Spell / Quick-Play
+
+Descricao:
+Descarte 1 card e, depois, escolha até 2 Magias/Armadilhas no campo; destrua-as.

@@ -1,0 +1,6 @@
+Nome: Dimensional Barrier
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Declare 1 tipo de card de monstro (Ritual, Fusão, Sincro, Xyz ou Pêndulo); pelo resto deste turno, nenhum duelista pode Invocar monstros do tipo declarado por Invocação-Especial e, além disso, negue os efeitos de todos os monstros desse tipo enquanto eles estiverem no campo. Você só pode ativar 1 "Barragem Dimensional" por turno.

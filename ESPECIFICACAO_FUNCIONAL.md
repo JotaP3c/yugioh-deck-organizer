@@ -1,4 +1,4 @@
-# Especificacao Funcional
+﻿# Especificacao Funcional
 
 ## 1. Objetivo
 
@@ -44,16 +44,16 @@ Linhas iniciadas com `#` sao tratadas como comentario e tambem sao ignoradas.
 
 ```txt
 yugioh-deck-images/
-├── baixar_cartas.py
-├── nome_deck.txt
-├── Decks - txt/
-│   └── Nome do Deck/
-│       └── deck.txt
-└── Meu_deck/
-    ├── cartas-avulsas/
-    └── Nome do Deck/
-        ├── descricoes
-        └── imagens
+â”œâ”€â”€ baixar_cartas.py
+â”œâ”€â”€ nome_deck.txt
+â”œâ”€â”€ Meus starter decks.txt/
+â”‚   â””â”€â”€ Nome do Deck/
+â”‚       â””â”€â”€ deck.txt
+â””â”€â”€ Meus starter decks - Guia/
+    â”œâ”€â”€ cartas avulsas/
+    â””â”€â”€ Nome do Deck/
+        â”œâ”€â”€ descricoes
+        â””â”€â”€ imagens
 ```
 
 ## 5. Fluxo Principal
@@ -66,7 +66,7 @@ python baixar_cartas.py
 
 O sistema deve:
 
-1. criar as pastas base `Meu_deck`, `Decks - txt` e `Meu_deck/cartas-avulsas`, caso nao existam;
+1. criar as pastas base `Meus starter decks - Guia`, `Meus starter decks.txt` e `Meus starter decks - Guia/cartas avulsas`, caso nao existam;
 2. ler os nomes de decks em `nome_deck.txt`;
 3. para cada deck informado:
    - verificar se ja existe uma pasta organizada para o deck;
@@ -74,7 +74,7 @@ O sistema deve:
    - caso nao exista, buscar o deck na Fandom;
    - localizar a pagina de lista de cartas;
    - interpretar as cartas e quantidades;
-   - gerar `Decks - txt/Nome do Deck/deck.txt`;
+   - gerar `Meus starter decks.txt/Nome do Deck/deck.txt`;
    - buscar detalhes de cada carta;
    - salvar descricoes;
    - baixar imagens;
@@ -85,7 +85,7 @@ O sistema deve:
 Para cada deck encontrado, deve ser criado:
 
 ```txt
-Decks - txt/Nome do Deck/deck.txt
+Meus starter decks.txt/Nome do Deck/deck.txt
 ```
 
 Formato esperado:
@@ -103,39 +103,41 @@ Esse arquivo representa a lista interpretada do deck.
 Cada deck deve gerar uma pasta propria em:
 
 ```txt
-Meu_deck/Nome do Deck/
+Meus starter decks - Guia/Nome do Deck/
 ```
 
 Dentro dela, devem ser gerados:
 
-- um arquivo `.txt` de descricao para cada carta;
-- uma imagem para cada carta.
+- uma subpasta `Descricoes` com um arquivo `.txt` de descricao para cada carta;
+- uma subpasta `Imagens` com uma imagem para cada carta.
 
-## 8. Ordem dos Arquivos
+## 8. Padrao dos Arquivos
 
-A ordem dos arquivos deve ser controlada por prefixo numerico.
+Os arquivos devem usar nomes simples, sem numeracao, sem prefixo `descricao`, sem prefixo `imagem`, sem underscores e sem tipo da carta no nome.
 
-Primeiro devem ser geradas todas as descricoes:
+As descricoes devem ficar dentro da pasta `Descricoes` e usar apenas o nome da carta e extensao `.txt`:
 
-1. descricoes de monstros;
-2. descricoes de magias e armadilhas;
-3. descricoes de cartas do deck adicional.
+```txt
+Descricoes/Nome da Carta.txt
+```
 
-Depois devem ser geradas todas as imagens:
+As imagens devem ficar dentro da pasta `Imagens` e usar apenas o nome da carta e a extensao da imagem:
 
-1. imagens de monstros;
-2. imagens de magias e armadilhas;
-3. imagens de cartas do deck adicional.
+```txt
+Imagens/Nome da Carta.png
+```
+
+O tipo da carta deve continuar dentro do arquivo de descricao, no campo `Tipo:`.
 
 Exemplo:
 
 ```txt
-001 - descricao - Monstro - Blue-Eyes_White_Dragon.txt
-018 - descricao - Magia-Armadilha - True_Light.txt
-032 - descricao - Deck Adicional - Blue-Eyes_Ultimate_Dragon.txt
-042 - imagem - Monstro - Blue-Eyes_White_Dragon.png
-068 - imagem - Magia-Armadilha - True_Light.png
-075 - imagem - Deck Adicional - Blue-Eyes_Ultimate_Dragon.png
+Descricoes/Blue-Eyes White Dragon.txt
+Descricoes/True Light.txt
+Descricoes/Blue-Eyes Ultimate Dragon.txt
+Imagens/Blue-Eyes White Dragon.png
+Imagens/True Light.png
+Imagens/Blue-Eyes Ultimate Dragon.png
 ```
 
 ## 9. Classificacao das Cartas
@@ -157,7 +159,7 @@ Regras atuais:
 O sistema deve criar a pasta:
 
 ```txt
-Meu_deck/cartas-avulsas
+Meus starter decks - Guia/cartas avulsas
 ```
 
 Nesta versao, a pasta e apenas reservada.
@@ -204,13 +206,13 @@ Quando uma carta ou imagem falhar, o sistema deve informar o erro e continuar o 
 
 ## 13. Regras de Reprocessamento
 
-O sistema deve pular um deck quando ja existir uma pasta organizada correspondente dentro de `Meu_deck`.
+O sistema deve pular um deck quando ja existir uma pasta organizada correspondente dentro de `Meus starter decks - Guia`.
 
 Uma pasta e considerada organizada quando possui arquivos com o padrao atual:
 
 ```txt
-001 - descricao - ...
-042 - imagem - ...
+Descricoes/Nome da Carta.txt
+Imagens/Nome da Carta.png
 ```
 
 O arquivo `_deck_gerado.txt` nao deve ser criado e nao deve ser usado como criterio de controle.
@@ -241,10 +243,11 @@ Bibliotecas padrao usadas:
 
 Possiveis proximas evolucoes:
 
-- fluxo para popular `cartas-avulsas`;
+- fluxo para popular `cartas avulsas`;
 - arquivo TXT especifico para cartas avulsas;
 - importacao de CSV exportado por app de colecao;
 - identificacao de cartas por imagem;
 - relatorio de cartas repetidas;
 - relatorio de cartas por deck;
 - integracao com GitLab CI para validacao do script.
+

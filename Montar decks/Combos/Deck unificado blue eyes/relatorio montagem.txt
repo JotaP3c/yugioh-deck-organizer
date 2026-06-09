@@ -1,0 +1,21 @@
+Relatorio de montagem
+
+Decks usados:
+- Blue Eyes White Destiny
+- Saga of Blue Eyes White Dragon Structure Deck
+
+Estrategia usada: blue-eyes
+Main Deck: 40 cartas
+Deck Adicional: 11 cartas
+Sobras: 40 cartas
+
+Criterios:
+- respeitar as copias disponiveis nos dois decks de origem;
+- priorizar cartas do arquetipo principal;
+- priorizar buscadores, compras, invocadores e interrupcoes;
+- manter o Main Deck entre 40 e 60 cartas;
+- manter o Deck Adicional em ate 15 cartas;
+- nao incluir Tokens como cartas do Main Deck.
+
+Observacao sobre META:
+A montagem atual usa criterio local. A API oficial do YGOPRODeck ajuda com cartas, arquetipos, staples e banlist, mas nao ha um endpoint publico documentado para decklists competitivas prontas.

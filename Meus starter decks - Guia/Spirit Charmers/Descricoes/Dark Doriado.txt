@@ -1,0 +1,6 @@
+Nome: Dark Doriado
+Quantidade no deck: 1
+Tipo: Monster / Spellcaster / Pendulum / Effect
+
+Descricao:
+Se este card for Invocado por Invocação-Normal ou Especial: você pode selecionar 4 monstros do seu Deck (1 de TERRA, 1 de ÁGUA, 1 de FOGO e 1 de VENTO) e, depois, coloque-os no topo do Deck em qualquer ordem.

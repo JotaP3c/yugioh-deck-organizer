@@ -1,0 +1,6 @@
+Nome: Reinforcement of the Army
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Adicione 1 monstro Guerreiro de Nível 4 ou menos do seu Deck à sua mão.

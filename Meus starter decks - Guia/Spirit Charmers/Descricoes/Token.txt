@@ -1,0 +1,6 @@
+Nome: Token
+Quantidade no deck: 5
+Tipo: Monster / Token
+
+Descricao:
+Este card pode ser usado como uma Ficha.

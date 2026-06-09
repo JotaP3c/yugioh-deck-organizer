@@ -1,0 +1,6 @@
+Nome: Hero Mask
+Quantidade no deck: 1
+Tipo: Spell / Normal
+
+Descricao:
+Escolha 1 monstro com a face para cima que você controla; envie 1 monstro "HERÓI do Elemento" do seu Deck para o Cemitério e, se isso acontecer, até a Fase Final, o nome do alvo se torna o nome do monstro enviado.

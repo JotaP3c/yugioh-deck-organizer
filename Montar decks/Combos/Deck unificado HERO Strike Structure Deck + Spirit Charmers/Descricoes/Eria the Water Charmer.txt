@@ -1,0 +1,6 @@
+Nome: Eria the Water Charmer
+Quantidade no deck: 1
+Tipo: Monster / Spellcaster / Flip / Effect
+
+Descricao:
+VIRE: Escolha 1 monstro de ÁGUA que seu oponente controla; tome o controle do alvo enquanto este card estiver com a face para cima no campo.

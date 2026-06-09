@@ -1,0 +1,51 @@
+# Como jogar e combos - Deck unificado
+
+## Ideia do deck
+
+Este deck foi montado automaticamente a partir dos dois decks escolhidos. A lista prioriza cartas do tema principal, cartas repetidas que parecem ser centrais, buscadores, compras, invocadores e interrupcoes.
+
+Decks usados: HERO Strike Structure Deck + Spirit Charmers
+Main Deck: 40 cartas
+Deck Adicional: 5 cartas
+
+## Cartas principais do Main Deck
+
+- 1x Twin Twisters
+- 1x Effect Veiler
+- 1x Dark Ruler No More
+- 1x Reinforcement of the Army
+- 1x Raigeki
+- 1x Dimensional Barrier
+- 2x Familiar-Possessed - Wynn
+- 2x Familiar-Possessed - Hiita
+- 2x Familiar-Possessed - Eria
+- 2x Familiar-Possessed - Aussa
+- 1x Book of Eclipse
+- 1x Solemn Warning
+
+## Cartas principais do Deck Adicional
+
+- 1x Masked HERO Koga
+- 1x Masked HERO Divine Wind
+- 1x Masked HERO Dark Law
+- 1x Elemental HERO Great Tornado
+- 1x Contrast HERO Chaos
+
+## Como jogar
+
+1. Comece procurando as cartas que aparecem em maior quantidade, pois elas tendem a ser o motor do deck.
+2. Use buscadores e cartas de compra para chegar nas pecas principais.
+3. Guarde interrupcoes para jogadas que realmente geram vantagem para o oponente.
+4. Use o Deck Adicional quando isso transformar uma mao comum em pressao real ou remocao.
+5. Evite gastar todos os recursos no mesmo turno sem ter como continuar jogando depois.
+
+## Combos para testar
+
+- Starter + buscador: use uma carta inicial para buscar a peca que falta e montar campo.
+- Descarte + Cemiterio: se uma carta gera valor no Cemiterio, descarte ela como custo de uma carta de compra ou busca.
+- Monstro pequeno + Deck Adicional: transforme monstros menores em uma ameaca maior quando houver abertura.
+- Interrupcao + pressao: monte um campo que ataque bem e ainda tenha pelo menos uma resposta ao oponente.
+
+## Observacao
+
+Este manual e generico. Para deixar o guia mais competitivo, revise os combos depois de testar algumas partidas e ajuste as cartas que ficaram sobrando.

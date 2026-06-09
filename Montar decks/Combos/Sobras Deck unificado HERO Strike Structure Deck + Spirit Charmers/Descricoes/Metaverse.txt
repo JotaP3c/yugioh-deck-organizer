@@ -1,0 +1,6 @@
+Nome: Metaverse
+Quantidade no deck: 1
+Tipo: Trap / Normal
+
+Descricao:
+Pegue 1 Magia de Campo do seu Deck e ative-a ou adicione-a à sua mão.

@@ -1,12 +1,13 @@
 # Yu-Gi-Oh! Deck Organizer
 
-Projeto em Python para gerar pastas organizadas de decks de Yu-Gi-Oh! com:
+Projeto em Python para gerar e organizar decks de Yu-Gi-Oh! com:
 
-- lista de cartas do deck em arquivo `deck.txt`;
+- lista de cartas em `deck.txt`;
 - descricoes das cartas em arquivos `.txt`;
-- imagens das cartas em arquivos de imagem;
-- separacao por deck dentro da pasta `Meu_deck`;
-- suporte inicial para uma pasta de cartas avulsas.
+- imagens das cartas;
+- pasta individual por deck dentro de `Meus starter decks - Guia`;
+- pasta para cartas avulsas;
+- ferramenta para montar decks unificados a partir de dois decks existentes.
 
 ## Como Funciona
 
@@ -25,7 +26,7 @@ saga of blue eyes white dragon
 HERO Strike
 ```
 
-Ao executar o script, ele:
+Ao executar o script principal, ele:
 
 1. le cada nome de deck;
 2. busca o deck na API da Yu-Gi-Oh! Wiki/Fandom;
@@ -54,50 +55,73 @@ python baixar_cartas.py
 
 ```txt
 yugioh-deck-images/
-├── baixar_cartas.py
-├── nome_deck.txt
-├── Decks - txt/
-│   └── Nome do Deck/
-│       └── deck.txt
-└── Meu_deck/
-    ├── cartas-avulsas/
-    └── Nome do Deck/
-        ├── 001 - descricao - Monstro - Nome_da_Carta.txt
-        ├── 002 - descricao - Magia-Armadilha - Nome_da_Carta.txt
-        ├── 003 - descricao - Deck Adicional - Nome_da_Carta.txt
-        ├── 004 - imagem - Monstro - Nome_da_Carta.png
-        ├── 005 - imagem - Magia-Armadilha - Nome_da_Carta.png
-        └── 006 - imagem - Deck Adicional - Nome_da_Carta.png
+|- baixar_cartas.py
+|- nome_deck.txt
+|- Meus starter decks.txt/
+|  |- Nome do Deck/
+|     |- deck.txt
+|     |- Como jogar e combos.txt
+|- Meus starter decks - Guia/
+|  |- cartas avulsas/
+|  |- Nome do Deck/
+|     |- Descricoes/
+|     |  |- Nome da Carta.txt
+|     |- Imagens/
+|        |- Nome da Carta.png
+|- Montar decks/
+   |- montar_deck.py
+   |- Combos/
+      |- Deck unificado blue eyes/
+      |- Sobras Deck unificado blue eyes/
 ```
 
-## Organizacao dos Arquivos do Deck
+## Padrao dos Arquivos
 
-Dentro da pasta de cada deck, os arquivos sao ordenados por prefixo numerico:
-
-1. primeiro as descricoes dos monstros;
-2. depois as descricoes de magias e armadilhas;
-3. depois as descricoes das cartas do deck adicional;
-4. depois as imagens dos monstros;
-5. depois as imagens de magias e armadilhas;
-6. por fim as imagens das cartas do deck adicional.
-
-Exemplo:
+Dentro da pasta de cada deck, os arquivos seguem um padrao visual simples:
 
 ```txt
-001 - descricao - Monstro - Blue-Eyes_White_Dragon.txt
-018 - descricao - Magia-Armadilha - True_Light.txt
-032 - descricao - Deck Adicional - Blue-Eyes_Ultimate_Dragon.txt
-042 - imagem - Monstro - Blue-Eyes_White_Dragon.png
-068 - imagem - Magia-Armadilha - True_Light.png
-075 - imagem - Deck Adicional - Blue-Eyes_Ultimate_Dragon.png
+Descricoes/
+|- Blue-Eyes White Dragon.txt
+|- True Light.txt
+
+Imagens/
+|- Blue-Eyes White Dragon.png
+|- True Light.png
 ```
+
+Os nomes dos arquivos nao usam numeracao, prefixo `descricao`, prefixo `imagem`, underscores ou tipo da carta. As descricoes ficam primeiro na pasta `Descricoes`, e as imagens ficam depois na pasta `Imagens`. O tipo continua salvo dentro do arquivo de descricao, no campo `Tipo:`.
+
+## Montar Decks
+
+A pasta `Montar decks` contem um script para criar um deck unificado a partir de dois decks ja baixados:
+
+```bash
+python "Montar decks\montar_deck.py"
+```
+
+O script pergunta:
+
+```txt
+Qual o primeiro deck?
+Qual o segundo deck?
+```
+
+Ele le os `deck.txt` dos dois decks, compara as cartas disponiveis, monta um novo deck entre 40 e 60 cartas no Main Deck, inclui o Deck Adicional quando existir, cria uma pasta para o novo deck e cria outra pasta com as sobras.
+
+O deck montado tambem recebe:
+
+- `Novo deck.txt`;
+- `Como jogar e combos.txt`;
+- `relatorio montagem.txt`.
+
+A pasta de sobras recebe apenas `Sobras.txt` como lista das cartas que ficaram fora.
 
 ## Cartas Avulsas
 
 A pasta:
 
 ```txt
-Meu_deck/cartas-avulsas
+Meus starter decks - Guia/cartas avulsas
 ```
 
 foi criada para uma evolucao futura.
@@ -129,12 +153,15 @@ Funcionalidades implementadas:
 - criacao de pasta individual por deck;
 - download de imagens;
 - geracao de descricoes;
-- organizacao por tipo de carta;
-- pasta `cartas-avulsas` criada.
+- organizacao com nomes simples para arquivos de descricao e imagem;
+- geracao de manuais `Como jogar e combos.txt`;
+- pasta `cartas avulsas`;
+- montagem de deck unificado em `Montar decks`.
 
 Funcionalidades futuras:
 
 - popular cartas avulsas por arquivo TXT;
 - importar cartas avulsas a partir de scanner/app externo;
 - identificar cartas por imagem/OCR;
+- melhorar a montagem de decks com fonte competitiva/meta;
 - gerar relatorios de colecao.

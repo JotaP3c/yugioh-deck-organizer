@@ -1,0 +1,73 @@
+# Como jogar e combos - Saga of Blue-Eyes White Dragon Structure Deck
+
+## Ideia do deck
+
+Este e um deck Blue-Eyes mais classico. Ele usa monstros Dragao grandes, formas simples de colocar "Blue-Eyes White Dragon" em campo e cartas de suporte para reviver ou proteger seus monstros. O deck nao tem tantas pecas modernas quanto "Blue-Eyes White Destiny", entao o foco e aprender a base: acelerar o Cemiterio, trazer dragoes grandes e atacar.
+
+O plano principal e:
+
+1. Colocar "Blue-Eyes White Dragon" na mao, campo ou Cemiterio.
+2. Usar cartas como "Dragon Shrine", "Silver's Cry" e "Monster Reborn".
+3. Controlar o ritmo com armadilhas simples.
+4. Finalizar com ataques de monstros grandes.
+
+## Cartas importantes
+
+- "Blue-Eyes White Dragon": principal atacante e alvo das cartas de suporte.
+- "The White Stone of Legend": quando vai ao Cemiterio, busca "Blue-Eyes White Dragon".
+- "Dragon Shrine": manda Dragao do Deck ao Cemiterio e ajuda a preparar revividas.
+- "Silver's Cry": revive um Dragao Normal, normalmente "Blue-Eyes White Dragon".
+- "Kaibaman": pode tributar a si mesmo para Invocar "Blue-Eyes White Dragon" da mao.
+- "Kaiser Sea Horse": ajuda a Invocar monstros de LUZ com menos custo.
+- "Trade-In": transforma monstro de Nivel 8 em compra de cartas.
+- "Cards of Consonance": pode descartar Tuner Dragao pequeno para comprar cartas.
+- "Azure-Eyes Silver Dragon": protege Dragoes e ajuda a recuperar monstros Normais.
+
+## Como jogar os primeiros turnos
+
+Procure uma forma de colocar "Blue-Eyes White Dragon" no Cemiterio sem perder ritmo. "Dragon Shrine" e uma das melhores cartas para isso.
+
+Se voce tiver "Silver's Cry" ou "Monster Reborn", tente preparar um alvo no Cemiterio antes de gastar essas cartas.
+
+Se tiver "The White Stone of Legend", mandar ela ao Cemiterio e uma boa forma de buscar "Blue-Eyes White Dragon" para mao.
+
+Se o oponente montar um campo forte, use cartas defensivas como "Fiendish Chain", "Compulsory Evacuation Device", "Enemy Controller" e "Swords of Revealing Light" para ganhar tempo.
+
+## Combos basicos
+
+### Combo 1 - Dragon Shrine com Blue-Eyes
+
+1. Ative "Dragon Shrine".
+2. Envie "Blue-Eyes White Dragon" ao Cemiterio.
+3. Se possivel, envie tambem "The White Stone of Legend".
+4. Busque outro "Blue-Eyes White Dragon" com a Pedra.
+5. Use "Silver's Cry" ou "Monster Reborn" para reviver o Blue-Eyes.
+
+### Combo 2 - Kaibaman para invocacao rapida
+
+1. Tenha "Blue-Eyes White Dragon" na mao.
+2. Invoque "Kaibaman".
+3. Tribute "Kaibaman" para Invocar "Blue-Eyes White Dragon" da mao.
+4. Use o Blue-Eyes para pressionar com ataque ou preparar "Champion's Vigilance".
+
+### Combo 3 - Trade-In para acelerar
+
+1. Tenha um monstro de Nivel 8 na mao, como "Blue-Eyes White Dragon".
+2. Ative "Trade-In" e descarte esse monstro.
+3. Compre 2 cartas.
+4. Depois tente reviver o monstro descartado com "Silver's Cry", "Monster Reborn" ou "Call of the Haunted".
+
+### Combo 4 - Campo com Azure-Eyes
+
+1. Use um Tuner Dragao e um monstro adequado para fazer "Azure-Eyes Silver Dragon".
+2. Use Azure-Eyes para proteger seus Dragoes.
+3. No proximo turno, recupere um Dragao Normal do Cemiterio.
+4. Transforme isso em pressao constante.
+
+## Dicas para iniciantes
+
+- Este deck gosta de jogar de forma direta. Coloque um Dragao grande em campo e force o oponente a responder.
+- Nao gaste "Silver's Cry" cedo demais. Espere ter um bom alvo no Cemiterio.
+- "Champion's Vigilance" fica melhor quando voce controla "Blue-Eyes White Dragon".
+- "Shining Angel" ajuda a buscar monstros pequenos de LUZ e manter presenca no campo.
+- Se tiver muitos monstros grandes na mao, use "Trade-In" para destravar.
